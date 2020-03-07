@@ -4,8 +4,7 @@
 #### Poweroid
 * v2.3
 * v2.3-mini
-* v2.6
-* v2.6-mini
+* [v2.6 mini](https://github.com/shuliga/poweroid-sdk-1.0/wiki/Poweroid-v2.6-mini)
 * v2.7-mini
 #### Connectivity
 * BT-05
