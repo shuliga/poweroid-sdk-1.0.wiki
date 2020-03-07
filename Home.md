@@ -1,5 +1,4 @@
 # Poweroid
-## SDK
 ## Hardware
 ### Boards
 #### Poweroid
