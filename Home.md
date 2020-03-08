@@ -9,13 +9,14 @@
 * v2.6-mini
 [_Details_](https://github.com/shuliga/poweroid-sdk-1.0/wiki/Poweroid-v2.6-mini)
 ![Board Poweroid v2.6-mini](https://raw.githubusercontent.com/shuliga/poweroid-sdk-1.0/assets/boards/Poweroid_26_mini_w.png)
-* v2.7-mini
+* v2.7
+[_Details_](https://github.com/shuliga/poweroid-sdk-1.0/wiki/Poweroid-v2.7)
 * v2.7-DIN
 ![Board Poweroid v2.6-mini](https://raw.githubusercontent.com/shuliga/poweroid-sdk-1.0/assets/boards/Poweroid_27_din_wr.png)
 ### Connectivity
-* BT-05
-* BT-06
-* Radio
+* Bluetooth master HC-05
+* Bluetooth slave HC-06
+* Radio 433MHz HC-12 SI4463
 ### Relay
 * v1.1
 ### Relay Duo
