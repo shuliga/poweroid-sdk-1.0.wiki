@@ -26,4 +26,40 @@
 #### Controller
 * v2.0
 * v2.0-DIN
+## Interface
+### Commands
+* `get_ver` Returns device name.
+* `get_dht` Returns temperature and humidity sensor text value if installed otherwise '--'.
+* `get_state_{N}` Returns state step.
+* `disarm_state_{N}:{0|1}` Disarms (1) or enables (0) state for processing. Enabled state is set to inital step.
+* `get_prop_{N}` Returns popperty value.
+* `set_prop_{N}:{int}` Sets propperty value.
+* `load_props` Loads poperties settings from EEPROM in run-time.
+* `store_props` Stores popperties settings in EEPROM. They will be loaded on next reboot.
+* `reset_props` Restores poperties facory default settings in run-time.
+* `get_all_prop` Returns all popperties values.
+* `get_bin_prop_{N}` **Issued by controller.**
+* `set_bin_prop_{N}:{char[]}` **Issued by controller.**
+* `set_relay_{N}:{0|1}` Explicitly sets relay's state. Usually issued automatically.
+* `remote_state` Translates remote state between server and controller. **Issued automatically**.
+_Omitted when built with SAFE_RAM:_
+* `get_all_state` Returns all states.
+* `get_all_sensor` Returns all sensors values.
+* `get_all_relay` Returns all relays states.
+_Enabled if ALLOW_TOKED flag is set:_
+* `set_token:{int}` Sets device's token value. The device will comminicate only if the same token is passed to it.
+* `pass_token:{int}` Passes token to device. The device will enable communication channel if the token value is the same as set on it.
+### Status
+If communication allowed, device sends status every 4 seconds.
+* remote_state {host|server},{pops size},{default prop},{banner mode},{banner text | gauge info}
+### Flags
+Flags define communication abilities or special periferial modes.
+They are set during MCU programming or via controller.
+Flags a stores in bitwise format, from lowest to highest
+0. `RELAY_ON_LOW` Set for relays that triggers ON on LOW logical input.
+1. `REMOTE_ENABLE` Enables remote communication.
+2. `REMOTE_SERVER` Sets device mode to server. Used with REMOTE_ENABLE.
+3. `TOKEN_ENABLE` Enables communicatiom mode by token. Used with REMOTE_ENABLE, REMOTE_SERVER.
+4. `LOW_SPEED` Lowers communication serial port speed to 9600 baud. Used for long range radio modules.
+5. `REF_1V1` Sets analog pin referrence volatge level to 1.1V (internal).
 ## SDK
