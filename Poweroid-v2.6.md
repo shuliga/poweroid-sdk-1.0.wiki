@@ -1,2 +1,6 @@
-* Pinout
+### New features since v2.5
+* RTC power pads 3.3V
+* Reset socket RST1. Pins RST.
+* Pover AUX socket reduced to 1 row.
+### Pinout
 ![pinout](https://raw.githubusercontent.com/shuliga/poweroid-sdk-1.0/assets/boards/Poweroid_26_pinout.png)
