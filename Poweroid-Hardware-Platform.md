@@ -1,7 +1,6 @@
-# Poweroid
-## Hardware
-### Boards
-#### Poweroid
+# Hardware
+## Boards
+### Poweroid
 * v2.3
 * v2.3-mini
 * v2.6
@@ -13,22 +12,22 @@
 * v2.7-mini
 * v2.7-DIN
 ![Board Poweroid v2.6-mini](https://raw.githubusercontent.com/shuliga/poweroid-sdk-1.0/assets/boards/Poweroid_27_din_wr.png)
-#### Connectivity
+### Connectivity
 * BT-05
 * BT-06
 * Radio
-#### Relay
+### Relay
 * v1.1
-#### Relay Duo
+### Relay Duo
 * v1.0
 * v1.0-DIN
 ![Board Poweroid v2.6-mini](https://raw.githubusercontent.com/shuliga/poweroid-sdk-1.0/assets/boards/Poweroid_Relay_Duo_wr.png)
-#### Controller
+### Controller
 * v2.0
 * v2.0-DIN
 ***
-## Interface
-### Commands
+# Interface
+## Commands
 * `get_ver` Returns device name.
 * `get_dht` Returns temperature and humidity sensor text value if installed otherwise '--'.
 * `get_state_{N}` Returns state step.
@@ -50,10 +49,10 @@ _Omitted when built with SAFE_RAM:_
 _Enabled if ALLOW_TOKED flag is set:_
 * `set_token:{int}` Sets device's token value. The device will comminicate only if the same token is passed to it.
 * `pass_token:{int}` Passes token to device. The device will enable communication channel if the token value is the same as set on it.
-### Status
+## Status
 If communication allowed, device sends status every 4 seconds.
 * `remote_state {host|server},{pops size},{default prop},{banner mode},{banner text | gauge info}`
-### Flags
+## Flags
 Flags define communication abilities or special periferial modes.
 They are set during MCU programming or via controller.
 Flags a stores in bitwise format, from lowest to highest
@@ -64,4 +63,4 @@ Flags a stores in bitwise format, from lowest to highest
 4. `LOW_SPEED` Lowers communication serial port speed to 9600 baud. Used for long range radio modules.
 5. `REF_1V1` Sets analog pin referrence volatge level to 1.1V (internal).
 ***
-## SDK
+# SDK
