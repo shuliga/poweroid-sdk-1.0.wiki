@@ -1,5 +1,5 @@
 ### New features since v2.5
-* RTC power pads 3.3V
+* RTC backup power pads 3.3V
 * Reset socket RST1. Pin: RST.
 * Pover AUX socket reduced to 1 row.
 ### Pinout
