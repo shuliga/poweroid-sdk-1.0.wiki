@@ -56,12 +56,12 @@ If communication is allowed, the device sends status every 4 seconds.
 Flags define communication abilities or special periferial modes.
 They are set during MCU programming or via controller.
 Flags a stores in bitwise format, from lowest to highest
-0. `RELAY_ON_LOW` Set for relays that triggers ON on LOW logical input.
-1. `REMOTE_ENABLE` Enables remote communication.
-2. `REMOTE_SERVER` Sets device mode to server. Used with REMOTE_ENABLE.
-3. `TOKEN_ENABLE` Enables communicatiom mode by token. Used with REMOTE_ENABLE, REMOTE_SERVER.
-4. `LOW_SPEED` Lowers communication serial port speed to 9600 baud. Used for long range radio modules.
-5. `REF_1V1` Sets analog pin referrence volatge level to 1.1V (internal).
+1. `RELAY_ON_LOW` Set for relays that triggers ON on LOW logical input.
+2. `REMOTE_ENABLE` Enables remote communication.
+3. `REMOTE_SERVER` Sets device mode to server. Used with REMOTE_ENABLE.
+4. `TOKEN_ENABLE` Enables communicatiom mode by token. Used with REMOTE_ENABLE, REMOTE_SERVER.
+5. `LOW_SPEED` Lowers communication serial port speed to 9600 baud. Used for long range radio modules.
+6. `REF_1V1` Sets analog pin referrence volatge level to 1.1V (internal).
 **Sample** Flags with REMOTE_ENABLE | REMOTE_SERVER = 00000110 = 6
 ***
 # SDK
