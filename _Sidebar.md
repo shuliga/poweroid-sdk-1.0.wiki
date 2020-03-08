@@ -4,6 +4,6 @@
 * Poweroid v2.6-DIN
 * Poweroid v2.7
 ### Interface
-* [[Commands|#commands]] 
-* [[Status|status]] 
-* [[Flags|#flags]] 
+* [Commands](#commands)
+* [Status](#status)
+* [Flags](#flags)
