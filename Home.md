@@ -26,6 +26,7 @@
 #### Controller
 * v2.0
 * v2.0-DIN
+***
 ## Interface
 ### Commands
 * `get_ver` Returns device name.
@@ -51,7 +52,7 @@ _Enabled if ALLOW_TOKED flag is set:_
 * `pass_token:{int}` Passes token to device. The device will enable communication channel if the token value is the same as set on it.
 ### Status
 If communication allowed, device sends status every 4 seconds.
-* remote_state {host|server},{pops size},{default prop},{banner mode},{banner text | gauge info}
+* `remote_state {host|server},{pops size},{default prop},{banner mode},{banner text | gauge info}`
 ### Flags
 Flags define communication abilities or special periferial modes.
 They are set during MCU programming or via controller.
@@ -62,4 +63,5 @@ Flags a stores in bitwise format, from lowest to highest
 3. `TOKEN_ENABLE` Enables communicatiom mode by token. Used with REMOTE_ENABLE, REMOTE_SERVER.
 4. `LOW_SPEED` Lowers communication serial port speed to 9600 baud. Used for long range radio modules.
 5. `REF_1V1` Sets analog pin referrence volatge level to 1.1V (internal).
+***
 ## SDK
