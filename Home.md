@@ -43,7 +43,7 @@
 * `set_bin_prop_{N}:{char[]}` **Issued by controller.**
 * `set_relay_{N}:{0|1}` Explicitly sets relay's state. Usually issued automatically.
 * `remote_state` Translates remote state between server and controller. **Issued automatically**.
-_Omitted when built with SAFE_RAM:_
+_Omitted when built with SAVE_RAM:_
 * `get_all_state` Returns all states.
 * `get_all_sensor` Returns all sensors values.
 * `get_all_relay` Returns all relays states.
