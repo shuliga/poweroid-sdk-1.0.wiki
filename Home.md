@@ -64,6 +64,6 @@ Flags a stores in bitwise format, from lowest to highest
 5. `LOW_SPEED` Lowers communication serial port speed to 9600 baud. Used for long range radio modules.
 6. `REF_1V1` Sets analog pin referrence volatge level to 1.1V (internal).
 
-**Sample** Flags with REMOTE_ENABLE | REMOTE_SERVER = 00000110 = 6
+**Sample** Flags: REMOTE_ENABLE | REMOTE_SERVER = 00000110 = 6
 ***
 # SDK
