@@ -51,8 +51,8 @@ _Enabled if ALLOW_TOKED flag is set:_
 * `set_token:{int}` Sets device's token value. The device will comminicate only if the same token is passed to it.
 * `pass_token:{int}` Passes token to device. The device will enable communication channel if the token value is the same as set on it.
 ## Status
-If communication is allowed, the device sends status every 4 seconds.
-* `remote_state {host|server},{pops size},{default prop},{banner mode},{banner text | gauge info}`
+If communication is allowed, the device sends out status message every 4 seconds.
+**Sample**  `remote_state {host|server},{pops size},{default prop},{banner mode},{banner text | gauge info}`
 ## Flags
 Flags define communication abilities or special periferial modes.
 They are set during MCU programming or via controller.
